@@ -32,6 +32,6 @@ window.APP_CONFIG = {
   ASISTENCIA: {
     url: 'https://congreriopana-alt.github.io/Asistencia-/',
     estadisticas: 'https://congreriopana-alt.github.io/Asistencia-/dashboard_el_rio.html',
-    extra: [],   // por ejemplo: ['Nombre Apellido']
+    extra: [], // por ejemplo: ['Nombre Apellido']
   },
 };
